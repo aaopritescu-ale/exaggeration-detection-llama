@@ -108,7 +108,7 @@ Rows are the actual label, columns the predicted label. Correct predictions are 
 - `results/strength_zeroshot_calibrated_llama3b.csv`: an extra run, C2 with calibration (not in the report).
 - `results/strength_cot_calibrated_llama3b.csv`: C5, including the reasoning text.
 - `results/scenario_tests_all.csv`: the 20 hand-written test pairs with the predictions of C1-C5.
-- `figures/`: the two figures above.
+- `figures/`: ![Macro-F1 per condition](Macro_F1.png), ![Predicted label distribution](Predicted_label.png)
 
 ## Scenario pairs
 
